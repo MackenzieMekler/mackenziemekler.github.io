@@ -1,4 +1,9 @@
-# Scientists develop a technique to select live cells under a microscope
+---
+title: Scientists develop a technique to select live cells under a microscope
+date: 2026-12-03
+categories: techniques
+---
+
 A new technique developed at Emory University now allows cancer biologists to identify tumor cells of interest and physically remove them from a bulk population for further study. As more and more research demonstrates the heterogeneity of tumor cells, the demand for experiments that allow the study of subpopulations has risen. Spatiotemporal genomic analysis or SaGA is one such technique that has been made to meet this demand. 
 What sets SaGA apart from other techniques is that it allows separation and study of cells based on how they look or act. Other techniques such as single-cell RNA sequencing or flow cytometry which can achieve single-cell resolution are limited by an initial random selection. In both of these techniques, cells must be collected from a tissue or blood and then suspended in liquid and stained or lysed for RNA. There is inherent randomness in this process because a sample of cells is selected to be analyzed. SaGA allows scientists to use microscopy to pick out cells of their choosing completely avoiding this random selection. Additionally, many single cell resolved assays are "endpoint assays" which is to say that they destroy the sample. SaGA, on the other hand, can produce live cells which can then be grown out and studied again afterwards. 
 SaGA relies on a fluorescent protein dendra. Tumor cells can be made to express dendra which allows them to emit a green light when excited by a laser. This is a common technique used across cell science so much so that fluorescent proteins have been made to cover nearly the entire visible spectrum. Dendra is set apart from these others however, by the fact that it doesn't always emit the same light. Normally, dendra emits a green light, however, when exposed to a 400nm laser, it undergoes a chemical reaction that changes its fluorescence to red. Cell sorters, which can sort cells into flasks based on fluorescence, can then be used to isolate selected cell. 
