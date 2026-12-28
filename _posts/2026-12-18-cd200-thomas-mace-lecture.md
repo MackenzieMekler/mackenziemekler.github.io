@@ -2,6 +2,7 @@
 title: Newly discovered immunomodulatory pathway may explain resistance to immunotherapy in pancreatic cancer
 date: 2026-12-18
 tags: [ elkin ]
+categories: [research, elkin]
 ---
 
 Immunotherapies have stepped into central focus in the 21st century. These are therapies that harness the body's immune system to fight a disease. The area where they have made the largest impact so far is in cancer therapy where these have become breakthroughs in melanoma, leukemias, lung cancer and more. However, thus far pancreatic cancer—the 3rd leading cause of cancer-related death—has been relatively impervious to immunotherapy. This week, Emory invited Dr. Thomas Mace to talk about the work his lab is doing in understanding why pancreatic cancer has been so successful in resisting immunotherapy and how we may be able to change that. 
